@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BookScroll digital library — read classic books at your own pace.">
+<title>BookScroll — Digital Library</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="#home" aria-label="BookScroll home"><span class="brand-icon" aria-hidden="true">B</span><span>BookScroll<small>Digital library</small></span></a>
+  <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+   <a href="#home">Home</a><a href="#library">Library</a><a href="#categories">Categories</a><a href="#authors">Authors</a><a href="#collections">Collections</a><a href="#about">About</a>
+   <a href="#review" id="review-link" class="review-link" hidden>Review</a>
+  </nav>
+  <button id="theme" class="theme-button" type="button" aria-label="Switch color mode" title="Switch color mode"><span aria-hidden="true">◐</span><span class="theme-label">Theme</span></button>
+ </div>
+</header>
+<div id="preview-banner" class="preview-banner" hidden>Private review prototype. Only the approved library is eligible for publication.</div>
+<main id="main" class="main" tabindex="-1"><noscript><p>Enable JavaScript to browse the BookScroll catalog. Standalone reader files are available in the readers folder.</p></noscript></main>
+<footer class="footer"><div><a class="footer-brand" href="#home">BookScroll</a><p>Read the book in less time, rather than read about the book.</p></div><div><a href="#library">Library</a><a href="#about">About</a><a href="#home">Back to home</a></div></footer>
+</body>
+</html>
